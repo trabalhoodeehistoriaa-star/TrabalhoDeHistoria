@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabalho de História - 2025</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      color: #001f3f;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(to right, #001f3f, #0074d9);
+      padding: 20px;
+      color: white;
+    }
+
+    .inicio {
+      padding: 30px;
+      background-color: white;
+    }
+
+    .inicio img {
+      width: 250px;
+      height: auto;
+      margin: 20px auto;
+      display: block;
+    }
+
+    .grupos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .grupo {
+      background-color: #e6f0fa;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .grupo:hover {
+      transform: scale(1.05);
+      background-color: #cce0f7;
+    }
+
+    .grupo h2 {
+      color: #003366;
+    }
+
+    footer {
+      background: #001f3f;
+      color: white;
+      padding: 10px;
+      margin-top: 30px;
+    }
+
+    /* Responsividade */
+    @media (max-width: 1024px) {
+      .grupos {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .grupos {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Trabalho de História - 2025</h1>
+  </header>
+
+  <section class="inicio">
+    <h2>Bem-vindos ao nosso Trabalho!</h2>
+    <img src="logo.png" alt="Imagem do trabalho">
+    <p>Escolha o grupo para acessar seu conteúdo:</p>
+  </section>
+
+  <section class="grupos">
+    <a href="grupo1.html" class="grupo"><h2>Grupo 1</h2><p>Clique para ver</p></a>
+    <a href="grupo2.html" class="grupo"><h2>Grupo 2</h2><p>Clique para ver</p></a>
+    <a href="grupo3.html" class="grupo"><h2>Grupo 3</h2><p>Clique para ver</p></a>
+    <a href="grupo4.html" class="grupo"><h2>Grupo 4</h2><p>Clique para ver</p></a>
+    <a href="grupo5.html" class="grupo"><h2>Grupo 5</h2><p>Clique para ver</p></a>
+    <a href="grupo6.html" class="grupo"><h2>Grupo 6</h2><p>Clique para ver</p></a>
+  </section>
+
+  <footer>
+    <p>Trabalho de História - 9º Ano - 2025</p>
+  </footer>
+</body>
+</html>
